@@ -1,0 +1,92 @@
+html{
+    scroll-behavior: auto;
+
+#about-me:target,
+#education:target,
+#skills:target,
+#hobbies:target {
+    background-color:rgb(91, 31, 147)
+    border: 2px;
+    transition: all 0.3s;
+}
+
+header{
+    display: flex;
+    background-color: rgb(92, 7, 68);
+       align-items: center;
+}
+    img{
+        height: 300px;
+        width: 200px;
+        padding-left: 2px;
+        margin-left: 10px;
+        shape-margin: 20px;
+        border-radius: 60%;
+      
+     
+    }
+        h1{
+            color: rgb(1, 29, 7);
+            padding-right: 20px;
+            margin-left: 30px;
+            margin-right: 40px;
+            background-color: rgb(238, 137, 235);
+         }
+    .container {
+        display: flex;
+        justify-content: space-around;
+        align-items: end;
+        padding: 20px;
+        font-size: xx-large;
+        align-items: end;
+        gap: 50px;
+        text-decoration: underline;
+        background-color: rgb(214, 104, 174);
+    }
+    body{
+        background-color: rgb(134, 110, 122);
+        font-size: x-large;
+        margin-inline-end: 10px;
+        align-items: center;
+        
+        main{
+            text-align: center;
+            padding-block: 20px;
+            } 
+            #about-me{
+                background-image: url(h2);
+                background-position: 575px;
+                background-repeat: no-repeat;
+                justify-content: center;
+            }
+            #education{
+                background-image: url(h2);
+                background-position: 575px;
+                background-repeat: no-repeat;
+                justify-content: center;
+
+            }
+            #skills{
+                background-image: url(h2);
+                background-position: 575px;
+                background-repeat: no-repeat;
+                justify-content: center;
+            }
+            #hobbies{
+                background-image: url(h2);
+                background-position: 575px;
+                background-repeat: no-repeat;
+                justify-content: center;
+            }
+            #contacts{
+                text-align: center;
+                background-image: url(h2);
+                background-position: 575px;
+                background-repeat: no-repeat;
+            }
+        
+            
+            
+    
+
+       }   }
